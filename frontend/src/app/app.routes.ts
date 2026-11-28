@@ -22,8 +22,8 @@ export const routes: Routes = [
       { path: 'pagos', canActivate: [rolGuard('ADMIN_NEGOCIO')], title: 'FiadoPe · Registrar pago', loadComponent: () => import('./pages/pago/pago').then((m) => m.PagoPage) },
       { path: 'mi-cuenta', canActivate: [rolGuard('CLIENTE')], title: 'FiadoPe · Mi libreta', loadComponent: () => import('./pages/mi-cuenta/mi-cuenta').then((m) => m.MiCuentaPage) },
       { path: 'bitacora', canActivate: [rolGuard('ADMIN_NEGOCIO', 'ADMIN_PLATAFORMA')], title: 'FiadoPe · Bitácora', loadComponent: () => import('./pages/bitacora/bitacora').then((m) => m.BitacoraPage) },
-      { path: '', pathMatch: 'full', redirectTo: 'login' },
+      { path: '', pathMatch: 'full', redirectTo: '/login' },
     ],
   },
-  { path: '**', redirectTo: 'login' },
+  { path: '**', redirectTo: '/login' },
 ];
