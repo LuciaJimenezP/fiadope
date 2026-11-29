@@ -7,6 +7,8 @@ server:
 spring:
   application:
     name: fiadope-api
+  main:
+    banner-mode: console
   datasource:
     url: ${DB_URL}
     username: ${DB_USER}
